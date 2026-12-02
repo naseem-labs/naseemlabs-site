@@ -8,4 +8,4 @@ export const WHATSAPP_URL =
 export const DEMO_PATH = "/demo";
 export const PRIVACY_PATH = "/privacy";
 export const TERMS_PATH = "/terms";
-export const ONBOARDING_PATH = "/onboarding";
+export const ONBOARDING_PATH = "https://onboarding.naseemlabs.com";
